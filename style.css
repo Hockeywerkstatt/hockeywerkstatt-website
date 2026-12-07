@@ -285,3 +285,22 @@ section{padding:110px 0}.statement{text-align:center;background:var(--ice);color
 .start-grid .next-training{grid-template-columns:1fr;align-content:center;gap:18px;margin:0}
 .start-grid .next-training .soon-badge,.start-grid .next-training .btn{justify-self:start}
 @media(max-width:980px){.start-grid{grid-template-columns:1fr}}
+
+/* Mobile-Fix Hero: nichts darf breiter als der Bildschirm werden */
+html,body{overflow-x:clip}
+.hero-content{max-width:100%}
+.hero-layout>*{min-width:0}
+.hero h1,.hero-lead{overflow-wrap:break-word;hyphens:manual}
+@media(max-width:980px){
+  .hero-logo .brand-logo{width:150px;margin-bottom:0}
+  .hero-logo{margin-bottom:0}
+  .hero-layout{gap:24px}
+}
+@media(max-width:680px){
+  .hero-content{width:calc(100% - 32px);padding-top:105px;padding-bottom:70px}
+  .hero h1{font-size:clamp(2.6rem,11.5vw,5rem);margin:12px 0}
+  .hero-lead{font-size:clamp(1.5rem,7vw,2.2rem)}
+  .hero-copy{font-size:.98rem}
+  .hero-logo .brand-logo{width:120px}
+  .hero-values{gap:12px 20px;justify-items:center}
+}
