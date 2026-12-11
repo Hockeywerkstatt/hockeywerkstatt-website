@@ -306,4 +306,4 @@ html,body{overflow-x:clip}
 }
 
 /* Werte: eigene SVG-Icons */
-.value-icon img{display:block;width:64px;height:64px;object-fit:contain}
+.value-icon img{display:block;width:64px;height:64px;object-fit:contain;filter:brightness(0) saturate(100%) invert(12%) sepia(94%) saturate(4686%) hue-rotate(344deg) brightness(84%) contrast(100%)}
