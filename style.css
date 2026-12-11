@@ -304,3 +304,6 @@ html,body{overflow-x:clip}
   .hero-logo .brand-logo{width:120px}
   .hero-values{gap:12px 20px;justify-items:center}
 }
+
+/* Werte: eigene SVG-Icons */
+.value-icon img{display:block;width:64px;height:64px;object-fit:contain}
