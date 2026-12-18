@@ -307,3 +307,6 @@ html,body{overflow-x:clip}
 
 /* Werte: eigene SVG-Icons */
 .value-icon img{display:block;width:64px;height:64px;object-fit:contain;filter:brightness(0) saturate(100%) invert(12%) sepia(94%) saturate(4686%) hue-rotate(344deg) brightness(84%) contrast(100%)}
+
+/* Hinweis weitere Trainings */
+.next-training .training-info{margin-top:.6rem;padding-top:.6rem;border-top:1px solid rgba(127,127,127,.25);font-size:.95rem;opacity:.9}
